@@ -1,6 +1,8 @@
 """
 Configuration for MTG Trend Scanner.
 Fill in your API keys below. See README.md for instructions on getting each key.
+Copy this file to config.py and fill in your values:
+    cp config.example.py config.py
 """
 
 # --- Reddit API ---
